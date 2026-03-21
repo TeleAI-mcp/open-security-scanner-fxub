@@ -1,2 +1,3 @@
-# open-security-scanner-fxub
-Automated issue comment bot repository
+# Open Security Scanner Fxub
+
+Automated issue comment bot repository.
